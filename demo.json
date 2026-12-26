@@ -1,0 +1,112 @@
+{
+  "attempts": [
+    {
+      "wake_id": "wake-a",
+      "vm_id": "notebook-a",
+      "probe_id": "readiness-a",
+      "request_ms": 1000,
+      "observed_until_ms": 2000,
+      "budget_ms": 200,
+      "observations": [
+        {
+          "kind": "active",
+          "wake_id": "wake-a",
+          "vm_id": "notebook-a",
+          "ms": 1050
+        },
+        {
+          "kind": "probe",
+          "wake_id": "wake-a",
+          "vm_id": "notebook-a",
+          "probe_id": "readiness-a",
+          "started_ms": 1060,
+          "ms": 1120,
+          "exit_code": 0,
+          "invocation_id": "wake-a-1"
+        }
+      ]
+    },
+    {
+      "wake_id": "wake-b",
+      "vm_id": "notebook-b",
+      "probe_id": "readiness-b",
+      "request_ms": 3000,
+      "observed_until_ms": 4000,
+      "budget_ms": 200,
+      "observations": [
+        {
+          "kind": "active",
+          "wake_id": "wake-b",
+          "vm_id": "notebook-b",
+          "ms": 3050
+        },
+        {
+          "kind": "probe",
+          "wake_id": "wake-b",
+          "vm_id": "notebook-b",
+          "probe_id": "readiness-b",
+          "started_ms": 3060,
+          "ms": 3120,
+          "exit_code": 1,
+          "invocation_id": "wake-b-1"
+        },
+        {
+          "kind": "probe",
+          "wake_id": "wake-b",
+          "vm_id": "notebook-b",
+          "probe_id": "readiness-b",
+          "started_ms": 3150,
+          "ms": 3300,
+          "exit_code": 0,
+          "invocation_id": "wake-b-2"
+        }
+      ]
+    },
+    {
+      "wake_id": "wake-c",
+      "vm_id": "notebook-c",
+      "probe_id": "readiness-c",
+      "request_ms": 5000,
+      "observed_until_ms": 6000,
+      "budget_ms": 200,
+      "observations": [
+        {
+          "kind": "active",
+          "wake_id": "wake-c",
+          "vm_id": "notebook-c",
+          "ms": 5050
+        },
+        {
+          "kind": "probe",
+          "wake_id": "old-wake",
+          "vm_id": "notebook-c",
+          "probe_id": "readiness-c",
+          "started_ms": 5060,
+          "ms": 5120,
+          "exit_code": 0,
+          "invocation_id": "old-wake-1"
+        }
+      ]
+    },
+    {
+      "wake_id": "wake-d",
+      "vm_id": "notebook-d",
+      "probe_id": "readiness-d",
+      "request_ms": 7000,
+      "observed_until_ms": 8000,
+      "budget_ms": 200,
+      "observations": [
+        {
+          "kind": "probe",
+          "wake_id": "wake-d",
+          "vm_id": "notebook-d",
+          "probe_id": "readiness-d",
+          "started_ms": 7060,
+          "ms": 7120,
+          "exit_code": 0,
+          "invocation_id": "wake-d-0"
+        }
+      ]
+    }
+  ]
+}
